@@ -3,7 +3,7 @@
 # Rami Boubakri
 ### Pl4gueZ · Cybersecurity Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=500&lines=Offensive+Security+%26+Web+Pentesting;AI+%2B+Cybersecurity;eCPPT+%7C+eWPTX+%7C+RHCSA;THM+Top+1%25" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=500&lines=Offensive+Security+%26+Web+Pentesting;AI+%2B+Cybersecurity;eCPPT+%7C+eWPTX+%7C+eAIS;THM+Top+1%25" alt="Typing SVG" />
 
 **Student at TEK-UP University of Digital Sciences**  
 Eager to Learn, Break, and Secure ✨🔒
@@ -31,6 +31,8 @@ Deeply passionate about **offensive security**, **web application penetration te
 
 <div align="center">
 
+![eAIS](https://img.shields.io/badge/eAIS-INE-6A1B9A?style=flat-square)
+![eMAPT](https://img.shields.io/badge/eMAPT-INE-8E24AA?style=flat-square)
 ![eWPTX](https://img.shields.io/badge/eWPTX-INE-7B1FA2?style=flat-square)
 ![eCPPT](https://img.shields.io/badge/eCPPT-INE-1976D2?style=flat-square)
 ![eSOC](https://img.shields.io/badge/eSOC-INE-388E3C?style=flat-square)
@@ -48,6 +50,8 @@ Deeply passionate about **offensive security**, **web application penetration te
 
 </div>
 
+- **eAIS** — AI Security (INE) · Nov 2026
+- **eMAPT** — Mobile Application Penetration Tester (INE) · Oct 2026
 - **eWPTX** — Web Application Penetration Tester eXtreme (INE) · Oct 2026
 - **C3SA** — Certified Cyber Security Analyst (CyberWarFare Labs) · Oct 2026
 - **BTF** — Certified Blue Team Fundamentals (CyberWarFare Labs) · Oct 2026
@@ -61,6 +65,7 @@ Deeply passionate about **offensive security**, **web application penetration te
 - **CRTA** — Certified Red Team Analyst (CyberWarFare Labs) · Dec 2025
 - **AD-RTS** — Active Directory Red Team Specialist (CyberWarFare Labs) · Nov 2025
 - **eJPT** — Junior Penetration Tester (INE) · Oct 2025
+- **Ethical Hacker** — Cisco · Nov 2024
 
 ---
 
@@ -79,7 +84,7 @@ Deeply passionate about **offensive security**, **web application penetration te
 
 </div>
 
-**Focus areas:** Web App Pentesting · Active Directory · Privilege Escalation · SOC & Threat Detection · AI / RAG Agents · API Security
+**Focus areas:** Web App Pentesting · Mobile App Pentesting · Active Directory · Privilege Escalation · SOC & Threat Detection · AI Security · API Security
 
 ---
 
