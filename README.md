@@ -65,7 +65,6 @@ Deeply passionate about **offensive security**, **web application penetration te
 - **CRTA** — Certified Red Team Analyst (CyberWarFare Labs) · Dec 2025
 - **AD-RTS** — Active Directory Red Team Specialist (CyberWarFare Labs) · Nov 2025
 - **eJPT** — Junior Penetration Tester (INE) · Oct 2025
-- **Ethical Hacker** — Cisco · Nov 2024
 
 ---
 
