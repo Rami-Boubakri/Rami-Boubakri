@@ -72,18 +72,19 @@ Deeply passionate about **offensive security**, **web application penetration te
 
 <div align="center">
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
 
-**Focus areas:** Web App Pentesting · Mobile App Pentesting · Active Directory · Privilege Escalation · SOC & Threat Detection · AI Security · API Security
+**Focus areas:** Web App Pentesting · Mobile App Pentesting · Active Directory · Privilege Escalation · SOC & Threat Detection · AI Security · API Security · Secure Web Development
 
 ---
 
@@ -91,6 +92,7 @@ Deeply passionate about **offensive security**, **web application penetration te
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| **[Hypegate](https://github.com/Rami-Boubakri/Hypegate)** | Security-hardened event discovery & ticketing platform for Tunisia’s live events. Integer millimes monetary model, nonce-based CSP, EasyAdmin back-office, QR tickets, 115 tests. | PHP · Symfony 7.4 · MySQL · Stimulus · Turbo |
 | **[Raider-AI](https://github.com/Pl4gueZ/Raider-AI)** | Multi-source RAG + multi-agent council mode for ARC Raiders (2,070 grounded sources) | Python · FastAPI · pgvector · Next.js |
 | **[Sentinels](https://github.com/Pl4gueZ/Sentinels)** | Enterprise multi-agent AI platform for bank NPL risk detection & response orchestration | TypeScript |
 | **[SecureOps](https://github.com/notAnKy/secureops-backend)** | Cybersecurity Management Platform (backend + frontend) | Java · Spring Boot · React · TypeScript |
