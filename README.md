@@ -93,8 +93,8 @@ Deeply passionate about **offensive security**, **web application penetration te
 | Project | Description | Stack |
 |---------|-------------|-------|
 | **[Hypegate](https://github.com/Rami-Boubakri/Hypegate)** | Security-hardened event discovery & ticketing platform for Tunisia’s live events. Integer millimes monetary model, nonce-based CSP, EasyAdmin back-office, QR tickets, 115 tests. | PHP · Symfony 7.4 · MySQL · Stimulus · Turbo |
-| **[Raider-AI](https://github.com/Pl4gueZ/Raider-AI)** | Multi-source RAG + multi-agent council mode for ARC Raiders (2,070 grounded sources) | Python · FastAPI · pgvector · Next.js |
-| **[Sentinels](https://github.com/Pl4gueZ/Sentinels)** | Enterprise multi-agent AI platform for bank NPL risk detection & response orchestration | TypeScript |
+| **[Raider-AI](https://github.com/Rami-Boubakri/Raider-AI)** | Multi-source RAG + multi-agent council mode for ARC Raiders (2,070 grounded sources) | Python · FastAPI · pgvector · Next.js |
+| **[Sentinels](https://github.com/Rami-Boubakri/Sentinels)** | Enterprise multi-agent AI platform for bank NPL risk detection & response orchestration | TypeScript |
 | **[SecureOps](https://github.com/notAnKy/secureops-backend)** | Cybersecurity Management Platform (backend + frontend) | Java · Spring Boot · React · TypeScript |
 
 ---
