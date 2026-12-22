@@ -84,7 +84,7 @@ Deeply passionate about **offensive security**, **web application penetration te
 
 </div>
 
-**Focus areas:** Web App Pentesting · Mobile App Pentesting · Active Directory · Privilege Escalation · SOC & Threat Detection · AI Security · API Security · Secure Web Development
+**Focus areas:** Web App Pentesting · Mobile App Pentesting · Active Directory · Privilege Escalation · SOC & Threat Detection · AI Security · API Security · Secure Web Development · Smart Contract Security
 
 ---
 
@@ -93,6 +93,7 @@ Deeply passionate about **offensive security**, **web application penetration te
 | Project | Description | Stack |
 |---------|-------------|-------|
 | **[Argus](https://github.com/Rami-Boubakri/Argus)** | Lightweight Python SIEM & intrusion detection system. Parses auth/web/syslog into ECS events, detects attacks with MITRE-mapped rules + ML anomaly detection (Isolation Forest, Z-score), and generates HTML reports. | Python · scikit-learn · Flask · ECS · MITRE ATT&CK |
+| **[Solvent](https://github.com/Rami-Boubakri/Solvent)** | Full security audit & hardening of the EcoLend DeFi lending protocol. Manual review, Slither/Solhint, Foundry exploit PoCs, fuzzing, invariant testing, and a hardened rewrite with access control & reentrancy guards. | Solidity · Foundry · Slither · Chainlink |
 | **[Hypegate](https://github.com/Rami-Boubakri/Hypegate)** | Security-hardened event discovery & ticketing platform for Tunisia’s live events. Integer millimes monetary model, nonce-based CSP, EasyAdmin back-office, QR tickets, 115 tests. | PHP · Symfony 7.4 · MySQL · Stimulus · Turbo |
 | **[Raider-AI](https://github.com/Rami-Boubakri/Raider-AI)** | Multi-source RAG + multi-agent council mode for ARC Raiders (2,070 grounded sources) | Python · FastAPI · pgvector · Next.js |
 | **[Sentinels](https://github.com/Rami-Boubakri/Sentinels)** | Enterprise multi-agent AI platform for bank NPL risk detection & response orchestration | TypeScript |
